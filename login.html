@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); height: 100vh; display: flex; justify-content: center; align-items: center;">
+
+    <div style="background-color: #ffffff; padding: 40px 35px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); width: 100%; max-width: 380px; box-sizing: border-box;">
+        
+        <h2 style="margin: 0 0 8px 0; color: #333333; text-align: center; font-size: 26px; font-weight: 700;">Welcome Back</h2>
+        <p style="margin: 0 0 28px 0; color: #777777; text-align: center; font-size: 14px;">Please enter your details to sign in</p>
+
+        <form action="#" method="POST">
+            <!-- Email Field -->
+            <div style="margin-bottom: 18px;">
+                <label for="email" style="display: block; margin-bottom: 6px; color: #444444; font-size: 13px; font-weight: 600;">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required 
+                    style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 6px; font-size: 14px; box-sizing: border-box; outline: none;">
+            </div>
+
+            <!-- Password Field -->
+            <div style="margin-bottom: 14px;">
+                <label for="password" style="display: block; margin-bottom: 6px; color: #444444; font-size: 13px; font-weight: 600;">Password</label>
+                <input type="password" id="password" name="password" placeholder="••••••••" required 
+                    style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 6px; font-size: 14px; box-sizing: border-box; outline: none;">
+            </div>
+
+            <!-- Remember Me & Forgot Password -->
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; font-size: 13px;">
+                <label style="color: #555555; display: flex; align-items: center; cursor: pointer;">
+                    <input type="checkbox" style="margin-right: 6px; accent-color: #667eea;"> Remember me
+                </label>
+                <a href="#" style="color: #667eea; text-decoration: none; font-weight: 600;">Forgot password?</a>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" 
+                style="width: 100%; padding: 12px; background-color: #667eea; color: #ffffff; border: none; border-radius: 6px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);">
+                Sign In
+            </button>
+        </form>
+
+        <!-- Footer Link -->
+        <p style="margin: 24px 0 0 0; text-align: center; font-size: 13px; color: #666666;">
+            Don't have an account? <a href="register.html" style="color: #667eea; text-decoration: none; font-weight: 600;">Sign up</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
